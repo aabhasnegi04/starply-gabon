@@ -1,0 +1,129 @@
+:root {
+  font-family: 'Merriweather', serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(44, 32, 18, 0.92);
+  background: linear-gradient(120deg, #f5ecd7 0%, #e0c9b1 100%);
+  background-attachment: fixed;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background 0.5s;
+}
+
+a {
+  font-weight: 600;
+  color: #8d6748;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: #bfa074;
+  text-decoration: underline;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: inherit;
+  /* Subtle wood texture overlay */
+  background-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png');
+  background-repeat: repeat;
+  background-size: auto;
+  font-family: 'Merriweather', serif;
+  color: #4e342e;
+  transition: background 0.5s, color 0.3s;
+}
+
+html {
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6, .MuiTypography-h1, .MuiTypography-h2, .MuiTypography-h3, .MuiTypography-h4, .MuiTypography-h5, .MuiTypography-h6 {
+  font-family: 'Montserrat', 'Merriweather', serif;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+button, .MuiButton-root {
+  font-family: 'Montserrat', 'Merriweather', serif;
+  font-weight: 700;
+  border-radius: 12px;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  background: #f5ecd7;
+}
+::-webkit-scrollbar-thumb {
+  background: #e0c9b1;
+  border-radius: 8px;
+  border: 2px solid #f5ecd7;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #bfa074;
+}
+
+/* Text selection */
+::selection {
+  background: #bfa074;
+  color: #fff8ee;
+}
+
+/* Smooth transitions for section backgrounds */
+section, .MuiPaper-root, .MuiCard-root {
+  transition: background 0.5s, box-shadow 0.3s;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background: linear-gradient(120deg, #fff8ee 0%, #f5ecd7 100%);
+  }
+  body {
+    color: #4e342e;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+@media (max-width: 900px) {
+  body {
+    font-size: 1.05em;
+  }
+  h1, .MuiTypography-h1 { font-size: 2.2em; }
+  h2, .MuiTypography-h2 { font-size: 1.7em; }
+  h3, .MuiTypography-h3 { font-size: 1.3em; }
+  button, .MuiButton-root { font-size: 1em; padding: 0.7em 1.2em; }
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 0.98em;
+  }
+  h1, .MuiTypography-h1 { font-size: 1.5em; }
+  h2, .MuiTypography-h2 { font-size: 1.2em; }
+  h3, .MuiTypography-h3 { font-size: 1em; }
+  button, .MuiButton-root { font-size: 0.98em; padding: 0.6em 1em; }
+  section, .MuiPaper-root, .MuiCard-root {
+    border-radius: 4px !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
